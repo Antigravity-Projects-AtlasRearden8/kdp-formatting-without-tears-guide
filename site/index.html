@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KDP Formatting Without Tears — Asdale Dynamics, LLC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">KDP Formatting Without Tears</div>
+      <div class="tagline">Plain-English Paperback Guide<br>by Asdale Dynamics, LLC</div>
+      <ul class="nav-list">
+        <li><a href="#trim-sizes">01. Trim Sizes &amp; Bleed</a></li>
+        <li><a href="#margins-gutter">02. Margins &amp; Gutter Math</a></li>
+        <li><a href="#word-export">03. Taming Word &amp; PDF Export</a></li>
+        <li><a href="#front-back">04. Front &amp; Back Matter</a></li>
+        <li><a href="#checklist">05. Pre-Upload Checklist</a></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h1>KDP Formatting Without Tears</h1>
+      <p>A beginner-friendly manual for indie authors formatting paperbacks for Amazon KDP—without fighting Word formatting traps or guessing at gutter math.</p>
+
+      <section id="trim-sizes">
+        <h2>01. Trim Sizes, Paper, and Bleed</h2>
+        <p>Set your trim size <strong>before</strong> fixing page breaks or headers. Changing trim size later reflows your entire book.</p>
+        <table>
+          <thead>
+            <tr><th>Trim Size</th><th>Best For</th><th>Typical Pages</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>5" x 8"</strong></td><td>Novellas, poetry, compact fiction</td><td>100 – 250</td></tr>
+            <tr><td><strong>5.5" x 8.5"</strong></td><td>Literary fiction, memoirs</td><td>150 – 350</td></tr>
+            <tr><td><strong>6" x 9"</strong></td><td>Most trade paperbacks &amp; non-fiction</td><td>200 – 450</td></tr>
+            <tr><td><strong>8.5" x 11"</strong></td><td>Workbooks, manuals, journals</td><td>60 – 200</td></tr>
+          </tbody>
+        </table>
+        <div class="callout">
+          <strong>No Bleed vs. Bleed:</strong> Choose <strong>No Bleed</strong> if your text and images stay inside the margins (PDF size = exact trim size). Only choose <strong>Bleed</strong> if ink touches the physical paper edge (add <code>0.125"</code> to width and <code>0.25"</code> to height).
+        </div>
+      </section>
+
+      <section id="margins-gutter">
+        <h2>02. Margins and Gutter Math</h2>
+        <p>KDP requires larger inside (gutter) margins as your page count grows, because thicker books bend deeper into the spine.</p>
+        <table>
+          <thead>
+            <tr><th>Page Count</th><th>KDP Minimum Gutter</th><th>Recommended Gutter</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>24 – 150 pages</td><td><code>0.375"</code></td><td><code>0.625" – 0.75"</code></td></tr>
+            <tr><td>151 – 300 pages</td><td><code>0.500"</code></td><td><code>0.75" – 0.85"</code></td></tr>
+            <tr><td>301 – 500 pages</td><td><code>0.625"</code></td><td><code>0.85" – 0.95"</code></td></tr>
+            <tr><td>501 – 700 pages</td><td><code>0.750"</code></td><td><code>1.00"</code></td></tr>
+          </tbody>
+        </table>
+        <p><strong>Always enable Mirror Margins</strong> (Word: <code>Layout → Margins → Custom Margins → Mirror margins</code>) so odd and even pages place the gutter in the spine.</p>
+        <p><strong>Spine Width Formula:</strong> White paper = <code>Pages × 0.002252"</code> | Cream paper = <code>Pages × 0.0025"</code>.</p>
+      </section>
+
+      <section id="word-export">
+        <h2>03. Taming Word &amp; Clean PDF Export</h2>
+        <ul>
+          <li><strong>Use Styles, not manual spaces:</strong> Set first-line indents (<code>0.25"–0.3"</code>) and chapter spacing inside your Paragraph Styles. Never use <code>Tab</code> or repeated <code>Enter</code> keys.</li>
+          <li><strong>Section Breaks:</strong> Insert <code>Section Break (Next Page)</code> before Chapter 1, turn off <code>Link to Previous</code>, and start page numbering at <code>1</code>.</li>
+          <li><strong>Embed Fonts:</strong> In Word (Windows), go to <code>File → Options → Save</code> and check <em>Embed fonts in the file</em>. In LibreOffice, use <code>Export as PDF/A</code>.</li>
+          <li><strong>Never use "Print to PDF":</strong> Use <code>File → Save As → PDF</code> (Standard publishing quality) so custom trim sizes and 300 DPI images are preserved.</li>
+        </ul>
+      </section>
+
+      <section id="front-back">
+        <h2>04. Front &amp; Back Matter Order</h2>
+        <p>Standard front matter order: Half-Title (right) → Title Page (right) → Copyright Page (left) → Dedication (right) → Table of Contents (right). Back matter: Acknowledgments → About the Author → Also By.</p>
+      </section>
+
+      <section id="checklist">
+        <h2>05. Interactive Pre-Upload Checklist</h2>
+        <div class="checklist">
+          <label><input type="checkbox"> Exact PDF page size matches KDP trim size (e.g., 6.00 × 9.00 in)</label>
+          <label><input type="checkbox"> Total page count is at least 24 pages and an even number</label>
+          <label><input type="checkbox"> Mirror Margins enabled (verified in Two-Page View)</label>
+          <label><input type="checkbox"> Inside (gutter) margin meets KDP minimum for page count</label>
+          <label><input type="checkbox"> All fonts show as Embedded in PDF Properties</label>
+          <label><input type="checkbox"> Front matter has no page numbers; Chapter 1 starts on Page 1</label>
+          <label><input type="checkbox"> All interior images are 300 DPI</label>
+        </div>
+      </section>
+
+      <footer>
+        Copyright &copy; 2026 Asdale Dynamics, LLC &middot; MIT License
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
